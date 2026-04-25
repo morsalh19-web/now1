@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /* background div */
+    .div1{
+        background-color: rgba(122, 194, 122, 0.493);
+        width: 1330px;
+        height: 600px;
+    }
+    /* text 1*/
+    .p1{
+        color: rgb(3, 27, 3);
+        float: left;
+        font-size: x-large;
+        margin-left: 150px;
+    }
+    /* navar */
+    .navar{
+        list-style-type: none;
+        color: black;
+        overflow: auto;
+    }
+    li{
+        float: left;
+        padding: 10px;
+        margin-left: 5px;
+        color: black;
+        margin-top: 15px;
+    }
+    .li1{
+        margin-left: 500px;
+        color: rgb(25, 97, 25);
+    }
+    /* Text failure */
+    hr{
+        width: 1085px;
+    }
+    /* text 2 */
+    .p2{
+        font-size: 60px;
+        margin-top: 100px;
+        float: left;
+        margin-left: 140px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+     /* Home 2 */
+     samp{
+        color: rgb(22, 126, 65);
+        font-family: none;
+    }
+    /* text 3 */
+    .sa1{
+        font-size: 16px;
+        color: black;
+        margin-left: 40px;
+        float: left;
+        margin-top: 25px;
+        border: 1px solid white;
+        padding: 10px;
+    }
+    /* div 2 */
+    .div2{
+        background-color: rgb(12, 73, 43);
+        width: 230px;
+        height: 310px;
+        margin-left: 980px;
+        margin-top: 80px;
+    }
+    /* picture div */
+    .div3{
+        background-image: url(https://cullumhomes.com/assets/galleries/interior-design/interior-design-1.jpeg);
+        width: 330px;
+        height: 200px;
+        background-size: cover;
+        float: left;
+        margin-top: 110px;
+        margin-left: 230px;
+        padding: 15px;
+    
+    }
+    /* 4 text */
+    .p3{
+        font-size: 20px;
+        float: left;
+        margin-left: 150px;
+    }
+    /* div 4 */
+    .div4{
+        background-color: white;
+        width: 1330px;
+        height: 500px;
+    }
+    /* img 1 */
+    .img1{
+        height: 380px;
+        width: 230px;
+        margin-left: 100px;
+        margin-top: 50px;
+        overflow: auto;
+        float: left;
+    }
+     /* div 5 */
+     .div5{
+        background-color: rgb(12, 73, 43);
+        width: 230px;
+        height: 380px;
+        float: left;
+        margin-top: 50px;
+        margin-left: 15px;
+
+    }
+    /* img 2 and text */
+    .img2{
+        margin-top: 0px;
+        height: 300px;
+        width: 230px;
+    }
+    #h22{
+        color: white;
+        text-align: center;
+        font-size: 20px;
+        margin-top: 5px;
+        font-family: monospace;
+    }
+    /* text 5 */
+    .p4{
+        margin-top: 50px;
+        margin-left: 30px;
+        float: left;
+        font-size: 32px;
+    }
+    /* mark (HISTORY) */
+    mark{
+        color: rgb(12, 73, 43);
+        background-color: rgba(22, 126, 65, 0.199);
+    }
+    /* text 6 */
+    .p5{
+        display: inline-block;
+        margin-left: 30px;
+        margin-top: 0px;
+    }
+    /* text 7 */
+    .p6{
+        display: inline-block;
+        margin-left: 30px;
+    }
+    /* text 8,9 */
+    .pre1{
+        display: inline-block;
+        margin-left: 30px;
+        font-size: 16px;
+    }
+    .pre2{
+        display: inline-block;
+        margin-left: 30px;
+        font-size: 16px;
+        margin-top: 3px;
+    }
+    strong{
+        color: rgb(12, 73, 43);
+    }
+    /* div 6 */
+    .div6{
+        background-color: rgb(12, 73, 43);
+        width: 150px;
+        height: 40px;
+        margin-left: 610px;
+        margin-top: 15px;
+    }
+    .p7{
+        color: white;
+        font-size: large;
+        display: inline-block;
+        margin-top: 8px;
+        margin-left: 35px;
+    }
+    /* img icon */
+    .icon{
+        width: 150px;
+        height: 80px;
+        margin-left: 180px;
+        display: inline-block;
+        margin-top: -100px;
+    }
+    /* div 7 */
+    .div7{
+        background-color: white;
+        width: 1300px;
+        height: 400px;
+    }
+    /* div 8 */
+    .div8{
+        background-color: rgb(12, 73, 43);
+        width: 1000px;
+        height: 350px;
+        display: block;
+        margin: auto;
+    }
+    /* div 8 text 1,2,3 */
+    .p8{
+        color: white;
+        font-size: 30px;
+        float: left;
+        margin-left: 40px;
+        margin-top: 100px;
+    }
+    /* mark (PROJECTS) */
+    .mark{
+        background-color: white;
+        color: rgb(12, 73, 43);
+    }
+    .p9{
+        color: white;
+        float: left;
+        font-size: 60px;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-left: -280px;
+        margin-top:160px;
+    }
+    .p10{
+        color: white;
+        float: left;
+        font-size: 20px;
+        margin-left: -240px;
+        margin-top:195px;
+    }
+    /* div8 , 6picture */
+    .picture1{
+        background-image: url(https://mir-s3-cdn-cf.behance.net/project_modules/1400/fb3c26164574259.63f8f6532f0c6.jpg);
+        background-size: cover;
+        width: 250px;
+        height: 175px;
+        margin-left: 748px;
+        margin-top: -18px;
+        border: 1px solid black;
+    }
+    .p11{
+        color: white;
+        float: left;
+        font-size: 17px;
+        margin-top: 100px;
+        margin-left: 70px;
+    }
+    /* picture2 */
+    .picture2{
+        background-image: url(https://st.hzcdn.com/fimgs/pictures/bathrooms/bentgrass-bend-naples-fl-private-residence-harwick-homes-img~4c11d5a902586669_5486-1-d6cdbc5-w500-h666-b0-p0.jpg);
+        background-size: cover;
+        width: 250px;
+        height: 175px;
+        margin-left: 550px;
+        margin-top: -177px;
+        border: 1px solid black;
+    }
+    .p12{
+        color: white;
+        float: left;
+        font-size: 17px;
+        margin-left: 50px;
+        margin-top: -60px;
+    }
+    /* picture3 */
+    .picture3{
+        background-image: url(https://www.stylewithin.co.uk/wp-content/uploads/2017/06/kitchens-753x502.jpg);
+        background-size: cover;
+        width: 220px;
+        height: 175px;
+        margin-left: 360px;
+        margin-top: -177px;
+        border: 1px solid black;
+    }
+    .p13{
+        color: white;
+        float: left;
+        font-size: 17px;
+        margin-left: 10px;
+        margin-top: -60px;
+    }
+    /* picture4 */
+    .picture4{
+        background-image: url(https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/7d1d03186079357.656f28cfc54a4.jpg);
+        background-size: cover;
+        width: 195px;
+        height: 171px;
+        margin-left: 802px;
+        border: 1px solid black;
+    }
+    .p14{
+        color: white;
+        float: left;
+        font-size: 17px;
+        margin-left: 10px;
+        margin-top: 120px;
+    }
+    /* picture5 */
+    .picture5{
+        background-image: url(https://rugsandcarpets.ae/wp-content/uploads/2022/08/Durable-Home-Furniture-Dubai.jpg);
+        background-size: cover;
+        width: 230px;
+        height: 171px;
+        margin-left: 570px;
+        margin-top: -173px;
+        border: 1px solid black;
+    }
+    .p15{
+        color: white;
+        float: left;
+        font-size: 17px;
+        margin-left: 20px;
+        margin-top: -60px;
+    }
+    /* picture6 */
+    .picture6{
+        background-image: url(https://foyr.com/learn/wp-content/uploads/2019/03/1-2-1.jpg);
+        background-size: cover;
+        width: 220px;
+        height: 171px;
+        margin-left: 360px;
+        margin-top: -173px;
+        border: 1px solid black;
+    }
+    .p16{
+        color: white;
+        float: left;
+        font-size: 17px;
+        margin-left: 20px;
+        margin-top: -60px;
+    }
+    /* div 9 , text and picture */
+    .div9{
+        background-color: rgba(122, 194, 122, 0.493);
+        width: 1330px;
+        height: 430px;
+    }
+    .p17{
+        font-size: 30px;
+        float: left;
+        margin-left: 100px;
+        margin-top: 50px;
+    }
+    .diim{
+        float: left;
+        width: 900px;
+        height: 250px;
+        margin-top: 120px;
+        margin-left: -380px;
+    }
+    /* div 10, div and picture and text */
+    .div10{
+        background-color: white;
+        width: 1330px;
+        height: 330px;
+    }
+    .divcolor{
+        background-color: rgb(12, 73, 43);
+        width: 230px;
+        height: 280px;
+        margin-left: 200px;
+        margin-top: 70px;
+    }
+    .diim2{
+        width: 330px;
+        height: 200px;
+        float: left;
+        margin-top: 40px;
+        margin-left: 60px;
+    }
+    .p18{
+        float: left;
+        margin-left: 630px;
+        font-size: 26px;
+        margin-top: -230px;
+    }
+    .p19{
+        float: left;
+        margin-left: 630px;
+        font-size: 15px;
+        margin-top: -180px;
+    }
+    .p20{
+        float: left;
+        margin-left: 630px;
+        font-size: 18px;
+        margin-top: -110px;
+    }
+    /* div video */
+    .divvideo{
+        background-color: rgba(166, 238, 210, 0.308);
+        width: 1330px;
+        height: 550px;
+    }
+    /* one video */
+    video{
+        width: 1000px;
+        height: 500px;
+        display: block;
+        margin: auto;
+    }
+    /*  The final part */
+    .div11{
+        background-color: rgb(4, 32, 4);
+        width: 1330px;
+        height: 360px;
+        float: left;
+    }
+    /* texts */
+    .P21{
+        color: white;
+        margin-left: 110PX;
+        margin-top: 60px;
+        font-size: xx-large;
+    }
+    .p22{
+        color: white;
+        margin-left: 110px;
+        margin-top: -10px;
+        font-size: 17px;
+    }
+    .p23{
+        color: white;
+        margin-left: 480PX;
+        margin-top: -200px;
+        font-size: large;
+    }
+    .p24{
+        color: white;
+        margin-left: 480PX;
+        font-size: small;
+    }
+    .p25{
+        color: white;
+        margin-left: 480PX;
+        font-size: small;
+    }
+    .p26{
+        color: white;
+        margin-left: 480PX;
+        font-size: small;
+    }
+    /* icon img */
+    .img3{
+        margin-left: 480PX;
+        display: inline-block;
+        width: 170px;
+        height: 40px;
+    }
+    /* texts */
+    .p27{
+        color: white;
+        margin-left: 740pX;
+        margin-top: -180px;
+        font-size: large;
+    }
+    /* text pre */
+    .p28{
+        color: white;
+        margin-left: 740PX;
+        font-size: small;
+    }
+    /* texts */
+    .p29{
+        color: white;
+        margin-left: 940pX;
+        margin-top: -190px;
+        font-size: large;
+    }
+    /* text pre */
+    .p30{
+        color: white;
+        margin-left: 940PX;
+        font-size: small;
+    }
+    /* Text failure */
+    .hr1{
+        margin-top: 80px;
+        width: 1120px;
+    }
+    /* texts */
+    .p31{
+        color: white;
+        margin-left: 100px;
+        font-size: 15px;
+    }
+    .ul2{
+        list-style-type: none;
+        margin-left: 935px;
+        margin-top: -60px;
+    }
+    .li2{
+        color: white;
+    }
+</style>
+<body>
+    <!--  background div -->
+    <div class="div1">
+        <!-- text 1 -->
+        <p class="p1">iSTUDIO</p>
+        <!-- navar -->
+        <ul class="navar">
+            <li class="li1">Home</li>
+            <li>About</li>
+            <li>Ber vicia</li>
+            <li>Prajeels</li>
+            <li>Pager ^</li>
+            <li>Conlace</li>
+        </ul>
+        <!-- Text failure -->
+        <hr>
+        <!-- text 2 -->
+        <p class="p2">We Make Your 
+            <br>
+            <samp>Home</samp> Better
+            <br>
+            <!-- text 3 -->
+            <samp class="sa1">An Award Winning studio Bince 1990</samp>
+            <!-- picture div -->
+            <div class="div3"></div>
+        </p>
+        <!-- div 2 -->
+        <div class="div2"></div> 
+        <!-- 4 text -->
+        <br>
+        <p class="p3">♦ Cratted Furniture</p>
+        <p class="p3">♦ Sustainabla Matarial</p>
+        <p class="p3">♦ innovative Arahitacts</p>
+        <p class="p3">♦ Budgat Fnendly</p>
+    </div>
+    <!-- div 4 -->
+    <div class="div4">
+        <!-- img 1 -->
+        <img class="img1" src="https://i.pinimg.com/736x/57/89/90/578990ded746752a25ffd7c757da47be.jpg" alt="img">
+        <!-- div 5 -->
+        <div class="div5"> 
+            <!-- img 2 and text -->
+            <img class="img2" src="https://ballenblogger.com/wp-content/uploads/2024/10/indoor-plants.jpg" alt="img2">
+            <h3 id="h22">Award Winning 
+              <br>
+                Studio Since 1990</h3>
+        </div>
+        <!-- text 5 -->
+        <p class="p4"> <mark>HISTORY</mark>  of  Our  Creation</p>
+        <!-- text6 -->
+        <p class="p5">Tempor etal vhlt netur dt ditd Dum dakar dher ipnum et Lorpot sil.Aiqu diir
+            <br>
+            atedt diatt al wus laborw. Chia wrat spsurr at locuntt at wi, sed wtet no latnte lurwnt
+            <br>
+             si Santuns chia dus pura et unmpor wrmad magne dskare etal amaet
+        </p>
+        <!-- text 7 -->
+       <p class="p6">Aliqu dian atret diatt it vos labure. Clta etas ipiusr ut loran it se, sed stal nu
+       <br>
+           Libore later srl. Sarx,lus dike duu jualo et tempur.</p>
+         <!-- text 8,9 -->
+        <pre class="pre1"><strong>&#10004</strong> Anad Wnrins           <strong>&#10004</strong>M//kuppcrt</pre>
+         <br>
+        <pre class="pre2"><strong>&#10004</strong> Pratccicrultitatt     <strong>&#10004</strong> Fair Pricex</pre>
+        <!-- div 6 -->
+        <div class="div6">
+        <p class="p7">Read more</p>
+     </div>
+     <!-- img icon -->
+     <img class="icon" src="IMG_۲۰۲۵۱۰۱۰_۱۵۱۳۱۱.jpg" alt="img"> 
+    </div>
+    <!-- div 7 -->
+    <div class="div7">
+        <!-- div 8 -->
+        <div class="div8">
+            <!-- div 8 text 1,2,3 -->
+            <p class="p8">Our Latest <mark class="mark">PROJECTS</mark></p>
+            <br>
+            <p class="p9">6</p>
+            <p class="p10">of our latest projects</p>
+            <!-- div8 , 6picture -->
+            <div class="picture1">
+                <p class="p11">Bedroom
+                    <br>
+                    52 projects
+                </p>
+            </div>
+            <!-- picture2 -->
+            <div class="picture2">
+                <p class="p12">Bathroom
+                    <br>
+                    52 projects
+                </p>
+            </div>
+            <!-- picture3 -->
+            <div class="picture3">
+                <p class="p13">kitchen
+                    <br>
+                    72 projects
+                </p>
+            </div>
+            <!-- picture4 -->
+            <div class="picture4">
+                <p class="p14">Renovation
+                    <br>
+                    40 projects
+                </p>
+            </div>
+            <!-- picture5 -->
+            <div class="picture5">
+                <p class="p15">Furniture
+                    <br>
+                    87 projects
+                </p>
+            </div>
+            <!-- picture6 -->
+            <div class="picture6">
+                <p class="p16">Living Room
+                    <br>
+                    23 projects
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- div 9 , text and picture -->
+    <div class="div9">
+        <p class="p17">Our Professional <samp>DESIGNERS</samp></p>
+        <img class="diim" src="IMG_۲۰۲۵۱۰۱۰_۱۸۲۰۵۹.jpg" alt="img">
+    </div>
+    <!-- div 10, div and picture and text -->
+    <div class="div10">
+        <div class="divcolor">
+            <img class="diim2" src="IMG_۲۰۲۵۱۰۱۰_۱۸۲۱۳۹.jpg" alt="img">
+        </div>
+        <p class="p18">Sustainable Material</p>
+        <p class="p19">Aliqu dian atret diatt it vos labure. Clta etas ipiusr ut
+            <br>
+             loran it se, sed stal nu Libore later srl. Sarx,lus dike duu
+            <br>
+              jualo et tempur.</p>
+        <p class="p20">-----Boris Johnson</p>
+    </div>
+    <!-- div vidoe -->
+    <div class="divvideo">
+        <!-- one video -->
+        <video controls>
+            <source src="SnapInsta.to_AQMSjPpkBtjTNNEL5XAsYgtki4BxCcL5qfwYsc6hxoCkSqQnHk6syMshW1ASFU8_XUD4yLYiO_3NkGNnx47Pogr8hydgvU7XebQWXGY.mp4" type="video/mp4">
+            <source src="SnapInsta.to_AQMSjPpkBtjTNNEL5XAsYgtki4BxCcL5qfwYsc6hxoCkSqQnHk6syMshW1ASFU8_XUD4yLYiO_3NkGNnx47Pogr8hydgvU7XebQWXGY.mp4" type="video/ogg">
+        </video>
+    </div>
+    <!-- The final part -->
+    <div class="div11">
+        <p class="P21">iSTUDIO</p>
+        <!-- texts -->
+        <p class="p22">Tempor etal vhlt netur dt ditd Dum
+            <br>
+             dakar dher ipnum et Lorpot sil.Aiqu 
+             <br>
+             diir atedt diatt al wus laborw. Chia 
+             <br>
+             wrat spsurr at locuntt at wi, sed wtet no
+             <br>
+             latnte lurwnt si Santuns chia dus
+             <br>
+             pura et unmpor.</p>
+             <p class="p23">Bet in Touch</p>
+             <p class="p24">📍  123 Straut, New York, LS4</p>
+             <p class="p25">✆  +012 345 67880</p>
+             <p class="p26">📧 Hofrom/ample.com</p>
+             <!-- icon img -->
+             <img class="img3" src="IMG_20251011_163832_025.jpg" alt="img">
+             <!-- texts -->
+             <p class="p27">Popular Link</p>
+             <!-- text pre -->
+             <pre class="p28">> Abot Lis 
+                <br>> Cantmct Lis 
+                <br>> Prwacy Palcy 
+                <br>> Term & Condition 
+                <br>> Carau
+             </pre>
+             <!-- texts -->
+             <p class="p29">Our Servions</p>
+             <!-- text pre -->
+             <pre class="p30">> Waricr Diulgn
+                <br>> hnjact Manning
+                <br>> Maruihoon
+                <br>> mphruant
+                <br>> Lanchicpo Daign
+             </pre>
+             <!-- Text failure -->
+             <hr class="hr1">
+             <!-- texts -->
+             <p class="p31"> <ins>Yuar Dit Name</ins>,At Eigti Ramnmad Darigrnd By <ins>HTML Coder</ins>. Darigrnd by <ins>Tharnenagoc</ins></p>
+             <ul class="ul2">
+                <li class="li2">Home</li>
+                <li class="li2">Conlace</li>
+                <li class="li2">Halp</li>
+                <li class="li2">Pager</li>
+             </ul>
+    </div>
+</body>
+</html>
